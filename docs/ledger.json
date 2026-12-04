@@ -23,9 +23,9 @@
  "name": "Urna",
  "start": "2026-10-19T00:00:00Z",
  "started": true,
- "updated": "2026-12-03T04:50:43.783Z",
- "today": 45,
- "date": "2026-12-03",
+ "updated": "2026-12-04T05:51:43.624Z",
+ "today": 46,
+ "date": "2026-12-04",
  "price": 1.1,
  "link": "https://buy.stripe.com/28EbJ01303wr5kmbIngEg01",
  "kinds": [
@@ -233,6 +233,7 @@
   1.2,
   1.2,
   1.2,
+  1.1,
   1.1,
   1.1,
   1.1
