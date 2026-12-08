@@ -23,11 +23,11 @@
  "name": "Urna",
  "start": "2026-10-19T00:00:00Z",
  "started": true,
- "updated": "2026-12-07T16:52:20.219Z",
- "today": 49,
- "date": "2026-12-07",
- "price": 1.1,
- "link": "https://buy.stripe.com/28EbJ01303wr5kmbIngEg01",
+ "updated": "2026-12-08T16:33:45.706Z",
+ "today": 50,
+ "date": "2026-12-08",
+ "price": 1,
+ "link": "https://buy.stripe.com/cNiaEWfXU3wreUW27NgEg00",
  "kinds": [
   {
    "key": "seeds",
@@ -239,7 +239,8 @@
   1.1,
   1.1,
   1.1,
-  1.1
+  1.1,
+  1
  ],
  "box": 1,
  "reviveLink": null
