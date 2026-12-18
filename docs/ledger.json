@@ -23,9 +23,9 @@
  "name": "Urna",
  "start": "2026-10-19T00:00:00Z",
  "started": true,
- "updated": "2026-12-17T11:36:05.775Z",
- "today": 59,
- "date": "2026-12-17",
+ "updated": "2026-12-18T11:11:03.121Z",
+ "today": 60,
+ "date": "2026-12-18",
  "price": 1,
  "link": "https://buy.stripe.com/cNiaEWfXU3wreUW27NgEg00",
  "kinds": [
@@ -184,10 +184,10 @@
  },
  "fund": {
   "start": 30,
-  "balance": 25.79,
+  "balance": 20.79,
   "toBox": 0,
-  "rentPaid": 5,
-  "monthsLeft": 5.16
+  "rentPaid": 10,
+  "monthsLeft": 4.16
  },
  "priceHistory": [
   1,
@@ -240,6 +240,7 @@
   1.1,
   1.1,
   1.1,
+  1,
   1,
   1,
   1,
